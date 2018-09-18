@@ -19,3 +19,4 @@ IDeen
  score
  level (evtl. prozedural generiert)
  mukke
+ infotext
