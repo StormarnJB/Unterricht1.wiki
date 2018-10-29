@@ -9,7 +9,10 @@
 
 
 
-
+29. Oktober Pause überarbeitet
+ fehler layout behoben
+ procedures einf
+ überarbeitung der blöcke
 
 IDeen
  CHemtrail
